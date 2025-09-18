@@ -1,0 +1,15 @@
+[package]
+name = "CourseBadgePassport"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "e93e9eeb9f3978e262cb4159330629fe323c09d0f6486ce43c3b457afde2791a"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
